@@ -223,3 +223,8 @@ graph.c:51:8: error: ‘lista_adj’ undeclared (first use in this function); di
       |        list_adj
 graph.c:51:8: note: each undeclared identifier is reported only once for each function it appears in
 d405931
+Thu May 14 08:24:23 PM UTC 2026: 
+ graph.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|0
+113e2dc

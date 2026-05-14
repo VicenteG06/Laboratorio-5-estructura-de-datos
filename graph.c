@@ -48,7 +48,7 @@ List* getEdges(Graph* g, const char* label) {
     MapPair * pair = map_search(g -> adjacencyMap, (void *)label);
     if(pair == NULL) return NULL;
     List * list_adj = pair -> value;
-    if(lista_adj == NULL) return NULL;
+    if(list_adj == NULL) return NULL;
     return list_adj;
 }
 
