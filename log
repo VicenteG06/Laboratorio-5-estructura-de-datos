@@ -201,3 +201,15 @@ Thu May 14 08:19:48 PM UTC 2026:
  1 file changed, 1 insertion(+), 1 deletion(-)
  tests:  0|0
 fdf20ee
+Thu May 14 08:23:58 PM UTC 2026: 
+ graph.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getEdges’:
+graph.c:51:8: error: ‘lista_adj’ undeclared (first use in this function); did you mean ‘list_adj’?
+   51 |     if(lista_adj == NULL) return NULL;
+      |        ^~~~~~~~~
+      |        list_adj
+graph.c:51:8: note: each undeclared identifier is reported only once for each function it appears in
+8c4a884
