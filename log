@@ -29,3 +29,18 @@ map.h:22:37: note: expected ‘void *’ but argument is of type ‘const char *
       |                               ~~~~~~^~~
 cc1: all warnings being treated as errors
 68f8c21
+Thu May 14 08:05:33 PM UTC 2026: 
+ graph.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getWeight’:
+graph.c:52:52: error: passing argument 2 of ‘map_search’ discards ‘const’ qualifier from pointer target type [-Werror=discarded-qualifiers]
+   52 |     MapPair * pair = map_search(g -> adjacencyMap, label1);
+      |                                                    ^~~~~~
+In file included from graph.c:8:
+map.h:22:37: note: expected ‘void *’ but argument is of type ‘const char *’
+   22 | MapPair *map_search(Map *map, void *key);
+      |                               ~~~~~~^~~
+cc1: all warnings being treated as errors
+aeeb07f
