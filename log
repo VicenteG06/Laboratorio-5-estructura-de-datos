@@ -239,3 +239,15 @@ graph.c:47:60: error: ‘label’ undeclared (first use in this function)
       |                                                            ^~~~~
 graph.c:47:60: note: each undeclared identifier is reported only once for each function it appears in
 32676fb
+Thu May 14 08:28:45 PM UTC 2026: 
+ graph.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+In function ‘addEdge’,
+    inlined from ‘addEdge’ at graph.c:41:6:
+graph.c:44:32: error: ‘*edge.target’ may be used uninitialized [-Werror=maybe-uninitialized]
+   44 |     strcpy((char *) dest, edge -> target);
+      |                           ~~~~~^~~~~~~~~
+cc1: all warnings being treated as errors
+a310c76
