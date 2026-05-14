@@ -49,7 +49,14 @@ List* getEdges(Graph* g, const char* label) {
 int getWeight(Graph* g, const char* label1, const char* label2) {
     if (!g || !label1 || !label2) return -1;
     // Si no existe el origen o terminamos de iterar sin encontrar el destino
-    
+    MapPair * pair = map_search(g, label1);
+    List * list_adj = pair -> value;
+    Edge * nodo_adj = list_first(list_adj);
+    while(nodo_adj != NULL){
+        if(strcmp(nodo_adj -> target, label2) == 0){
+            return nodo_adj -> weight;
+        }
+    }
     return -1; 
 }
 

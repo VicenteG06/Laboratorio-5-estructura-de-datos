@@ -6,3 +6,26 @@ Fri May  8 10:07:21 PM UTC 2026:
  tests:  0|6
 ========================================
 36e8bf5
+Thu May 14 08:04:34 PM UTC 2026: 
+ graph.c | 9 ++++++++-
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getWeight’:
+graph.c:52:33: error: passing argument 1 of ‘map_search’ from incompatible pointer type [-Wincompatible-pointer-types]
+   52 |     MapPair * pair = map_search(g, label1);
+      |                                 ^
+      |                                 |
+      |                                 Graph *
+In file included from graph.c:8:
+map.h:22:26: note: expected ‘Map *’ but argument is of type ‘Graph *’
+   22 | MapPair *map_search(Map *map, void *key);
+      |                     ~~~~~^~~
+graph.c:52:36: error: passing argument 2 of ‘map_search’ discards ‘const’ qualifier from pointer target type [-Werror=discarded-qualifiers]
+   52 |     MapPair * pair = map_search(g, label1);
+      |                                    ^~~~~~
+map.h:22:37: note: expected ‘void *’ but argument is of type ‘const char *’
+   22 | MapPair *map_search(Map *map, void *key);
+      |                               ~~~~~~^~~
+cc1: all warnings being treated as errors
+68f8c21
