@@ -140,3 +140,17 @@ Thu May 14 08:13:03 PM UTC 2026:
  tests:  1|5
 ========================================
 cab350b
+Thu May 14 08:15:18 PM UTC 2026: 
+ graph.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘createGraph’:
+graph.c:31:25: error: implicit declaration of function ‘createMap’; did you mean ‘createGraph’? [-Wimplicit-function-declaration]
+   31 |     g -> adjacencyMap = createMap(is_equal_string);
+      |                         ^~~~~~~~~
+      |                         createGraph
+graph.c:31:23: error: assignment to ‘Map *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   31 |     g -> adjacencyMap = createMap(is_equal_string);
+      |                       ^
+30fa401
