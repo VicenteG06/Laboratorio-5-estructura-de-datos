@@ -42,7 +42,10 @@ void addEdge(Graph* g, const char* src, const char* dest, int weight) {
     if (!g || !src || !dest) return;
     Edge* edge = (Edge*) malloc(sizeof(Edge));
     edge -> target = strdup(dest);
-    if(edge -> target == NULL) return;
+    if(edge -> target == NULL){
+        free(edge->target);
+        return;
+    }
     edge -> weight = weight;
     
     MapPair *pair = map_search(g -> adjacencyMap, (void *) src);
