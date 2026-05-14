@@ -93,8 +93,9 @@ List* getAdjacentLabels(Graph* g, const char* label) {
         list_pushBack(list_labels, (char *) nodo_adj -> target);
         nodo_adj = list_next(list_adj);
     }
-    return list_labels; 
+    return NULL; 
 }
+
 
 void destroyGraph(Graph* g) {
     if (!g) return;
