@@ -93,7 +93,7 @@ List* getAdjacentLabels(Graph* g, const char* label) {
         list_pushBack(list_labels, (char *) nodo_adj -> target);
         nodo_adj = list_next(list_adj);
     }
-    return NULL; 
+    return list_adj; 
 }
 
 
