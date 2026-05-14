@@ -177,3 +177,22 @@ Thu May 14 08:18:36 PM UTC 2026:
  1 file changed, 1 deletion(-)
  tests:  0|0
 84d5ab7
+Thu May 14 08:19:40 PM UTC 2026: 
+ graph.c | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getEdges’:
+graph.c:50:12: error: ‘lista_adj’ undeclared (first use in this function); did you mean ‘list_adj’?
+   50 |     return lista_adj;
+      |            ^~~~~~~~~
+      |            list_adj
+graph.c:50:12: note: each undeclared identifier is reported only once for each function it appears in
+graph.c:49:12: error: unused variable ‘list_adj’ [-Werror=unused-variable]
+   49 |     List * list_adj = pair -> value;
+      |            ^~~~~~~~
+graph.c:51:1: error: control reaches end of non-void function [-Werror=return-type]
+   51 | }
+      | ^
+cc1: all warnings being treated as errors
+150a80f
