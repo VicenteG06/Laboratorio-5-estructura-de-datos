@@ -162,3 +162,13 @@ Thu May 14 08:15:40 PM UTC 2026:
 Thu May 14 08:16:26 PM UTC 2026: 
  tests:  0|0
 e6d4263
+Thu May 14 08:18:26 PM UTC 2026: 
+ graph.c | 1 +
+ 1 file changed, 1 insertion(+)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘createGraph’:
+graph.c:32:7: error: ‘Graph’ has no member named ‘ls’
+   32 |     g -> ls = list_create();
+      |       ^~
+711c375
