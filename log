@@ -228,3 +228,14 @@ Thu May 14 08:24:23 PM UTC 2026:
  1 file changed, 1 insertion(+), 1 deletion(-)
  tests:  0|0
 113e2dc
+Thu May 14 08:28:32 PM UTC 2026: 
+ graph.c | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘addEdge’:
+graph.c:47:60: error: ‘label’ undeclared (first use in this function)
+   47 |     MapPair *pair = map_search(g -> adjacencyMap, (void *) label);
+      |                                                            ^~~~~
+graph.c:47:60: note: each undeclared identifier is reported only once for each function it appears in
+32676fb
