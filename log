@@ -213,3 +213,13 @@ graph.c:51:8: error: ‘lista_adj’ undeclared (first use in this function); di
       |        list_adj
 graph.c:51:8: note: each undeclared identifier is reported only once for each function it appears in
 8c4a884
+Thu May 14 08:24:05 PM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘getEdges’:
+graph.c:51:8: error: ‘lista_adj’ undeclared (first use in this function); did you mean ‘list_adj’?
+   51 |     if(lista_adj == NULL) return NULL;
+      |        ^~~~~~~~~
+      |        list_adj
+graph.c:51:8: note: each undeclared identifier is reported only once for each function it appears in
+d405931
