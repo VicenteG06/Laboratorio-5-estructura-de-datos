@@ -50,6 +50,7 @@ int getWeight(Graph* g, const char* label1, const char* label2) {
     if (!g || !label1 || !label2) return -1;
     // Si no existe el origen o terminamos de iterar sin encontrar el destino
     MapPair * pair = map_search(g -> adjacencyMap, (char *)label1);
+    if(pair == NULL) return -1;
     List * list_adj = pair -> value;
     Edge * nodo_adj = list_first(list_adj);
     while(nodo_adj != NULL){
