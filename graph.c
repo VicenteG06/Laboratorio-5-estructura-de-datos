@@ -35,7 +35,11 @@ Graph* createGraph() {
 void addNode(Graph* g, const char* label) {
     if (!g || !label) return;
     List * list_adj = list_create();
-    map_insert(g -> adjacencyMap, strdup(label), list_adj);
+    MapPair* pair = map_search(g -> adjacencyMap, label);
+    if(pair != NULL){
+        pair -> value = list_adj;
+    }
+    else map_insert(g -> adjacencyMap, strdup(label), list_adj);
 }
 
 void addEdge(Graph* g, const char* src, const char* dest, int weight) {

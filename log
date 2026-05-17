@@ -320,3 +320,18 @@ Fri May 15 03:31:16 AM UTC 2026:
  tests:  12|0
 ========================================
 073261e
+Sun May 17 12:04:47 AM UTC 2026: 
+ graph.c | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+graph.c: In function ‘addNode’:
+graph.c:38:51: error: passing argument 2 of ‘map_search’ discards ‘const’ qualifier from pointer target type [-Werror=discarded-qualifiers]
+   38 |     MapPair* pair = map_search(g -> adjacencyMap, label);
+      |                                                   ^~~~~
+In file included from graph.c:8:
+map.h:22:37: note: expected ‘void *’ but argument is of type ‘const char *’
+   22 | MapPair *map_search(Map *map, void *key);
+      |                               ~~~~~~^~~
+cc1: all warnings being treated as errors
+30fe9cd
