@@ -35,7 +35,7 @@ Graph* createGraph() {
 void addNode(Graph* g, const char* label) {
     if (!g || !label) return;
     List * list_adj = list_create();
-    MapPair* pair = map_search(g -> adjacencyMap, label);
+    MapPair* pair = map_search(g -> adjacencyMap, (void *) label);
     if(pair != NULL){
         pair -> value = list_adj;
     }
